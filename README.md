@@ -1,195 +1,129 @@
-```
-┌─────────────────────────────────────────────┐
-│  Samy Bensalem  —  Nyx                      │
-│  Cybersecurity • SysAdmin • Dev             │
-│  https://bensalem.dev                       │
-└─────────────────────────────────────────────┘
+<div align="center">
 
-> root@cybersec:~# whoami  
-> samy.bensalem (aka Nyx)
+<img src="./assets/nyx-profile-banner.svg" alt="Samy Bensalem — Nyx | Cybersecurity, Infrastructure &amp; Development" width="100%">
 
-> cat /about  
-Administrateur réseaux & spécialiste cybersécurité, passionné par le code,  
-l'infra, et tout ce qui touche à la sécurité numérique.  
-Je construis des outils utiles, compacts et documentés,  
-souvent avec une touche créative (UI, jeux, univers médiéval-fantasy).
+**Administrateur systèmes &amp; réseaux · Cybersécurité · Développeur**
 
-───────────────────────────────────────────────
-> systemctl status nyx
+[Portfolio](https://bensalem.dev/) &nbsp;·&nbsp; [Project NAT20](https://project-nat20.com/) &nbsp;·&nbsp; [Me contacter](mailto:samy@bensalem.dev)
 
-🧠  Études : Master 2 Cybersécurité — E3IN / ESIEE-IT  
-🏢  Alternance : Inovie / Biofutur — Sécurité & Infrastructure  
-⚙️  Langages : Bash · Python · C · C++ · PHP · JS/TS · SQL  
-🖥️  Stack : Linux · Docker · AD/GPO · Nginx · FastAPI · GitHub Actions  
-📚  Méthodes : EBIOS RM · OpenSSL · PKI · Wireshark · Audit & Hardening  
+</div>
 
-───────────────────────────────────────────────
-> ls ~/projects -l
+---
 
-📁 honeypot-dashboard/  
- ↳ Flask + MongoDB honeypot metrics · Docker-ready dashboard
+## `$ whoami`
 
-📁 NyxLabs-QR-Suite/  
- ↳ Suite d’outils QR multi-lang (CLI + Web UI)
+Je suis **Samy Bensalem**, alias **Nyx**, diplômé d'un **Master 2 en cybersécurité (Bac+5)** à l'ESIEE-IT et également titulaire d'un diplôme de niveau Bac+3 en informatique.
 
-📁 CyberNet-Portfolio/  
- ↳ Portfolio PHP/JS léger · GitHub auto-sync · rapide à déployer
+À la croisée de la cybersécurité, de l'administration systèmes et réseaux et du développement logiciel, je conçois des applications, des outils et des infrastructures avec une attention particulière portée à la sécurité, à la maintenabilité et à l'expérience utilisateur.
 
-📁 CryptoForge/  
- ↳ Outil éducatif de chiffrement/déchiffrement de fichiers
+J'explore également l'automatisation, le self-hosting, les plugins et mods de jeux ainsi que les technologies liées au jeu de rôle.
 
-📁 CoinKeeperRPG/  
- ↳ Expérimentation entre finance et jeu de rôle · mini-RPG
+## `$ ls ~/projects`
 
-───────────────────────────────────────────────
-> cat /skills
+### Project NAT20
 
-Infrastructure & Sécurité  
-    → Linux · Docker · AD · Monitoring · Firewall · Hardening  
-Développement  
-    → Bash · Python · C/C++ · PHP · JavaScript / TypeScript  
-Web & UI  
-    → HTML · CSS · JS Vanilla · minimal frameworks  
-Méthodologies  
-    → EBIOS RM · PKI · cryptographie · pentest basique  
-Langues  
-    → 🇬🇧 Anglais (B1/B2) · 🇪🇸 Espagnol (A2/B1)
+> **Fondateur &amp; développeur | Virtual Tabletop (VTT)**
 
-───────────────────────────────────────────────
-> history | grep "career"
+Une plateforme de jeu de rôle conçue pour organiser des parties en ligne ou en présentiel. Elle réunit cartes interactives, figurines, dés 3D, brouillard de guerre, gestion des scènes et outils collaboratifs pour les maîtres du jeu et les joueurs.
 
-2022-2025 : Administrateur Réseaux & Sécurité @ BIOFUTUR / INOVIE  
- – Gestion du parc, supervision, GPO, GLPI, sauvegardes  
- – Déploiement de solutions de cybersécurité, monitoring et durcissement
+Lancée en août 2026.
 
-2020-2022 : Développeur Web Freelance  
- – Refonte de sites, modules clients, optimisation sécurité
+**[Découvrir Project NAT20 →](https://project-nat20.com/)**
 
-🎓 Formation complète en Cybersécurité  
- – BTS SIO → Bachelor → Master 2 E3IN / ESIEE-IT
+### Autres projets publics
 
-───────────────────────────────────────────────
-> curl https://bensalem.dev --head
+| Projet | Description |
+| :--- | :--- |
+| [**NyxTransfer**](https://github.com/Nyx-Off/NyxTransfer) | Partage de fichiers et de messages avec chiffrement côté navigateur. |
+| [**RavenTrace**](https://github.com/Nyx-Off/RavenTrace) | Outil OSINT en Python destiné à la recherche et aux investigations autorisées. |
+| [**Honeypot Dashboard**](https://github.com/Nyx-Off/honeypot-dashboard) | Collecte et visualisation des événements Cowrie avec Flask, MongoDB et Docker. |
+| [**Vinylarium**](https://github.com/Nyx-Off/Vinylarium) | Bibliothèque musicale interactive et auto-hébergée, intégrée à Discogs. |
+| [**CyberFeedBot**](https://github.com/Nyx-Off/CyberFeedBot) | Veille automatisée en cybersécurité et notifications Discord. |
+| [**CyberNet Portfolio**](https://github.com/Nyx-Off/CyberNet-Portfolio) | Template de portfolio web avec intégration GitHub. |
+| [**CryptoForge**](https://github.com/Nyx-Off/CryptoForge) | Application web de chiffrement et déchiffrement de fichiers. |
 
-HTTP/1.1 200 OK  
-Server: nginx  
-Location: /  
-Description: Portfolio complet, CV, projets & contact centralisé  
-Contact: samy.bensalem@etik.com · samy@bensalem.dev  
+[Voir tous mes dépôts publics →](https://github.com/Nyx-Off?tab=repositories)
 
-───────────────────────────────────────────────
-> echo "Philosophie"
+## `$ ./skills --list`
 
-- Faire **simple** et **lisible**.  
-- Créer des outils **stables** avant tout.  
-- Rendre les projets **ouverts et documentés**.  
-- Toujours mêler la **tech** à un **univers visuel** cohérent.
+### Développement
 
-───────────────────────────────────────────────
-> ./nyx --credits
+![Python](https://img.shields.io/badge/Python-172033?style=flat-square&logo=python&logoColor=5eead4)
+![JavaScript](https://img.shields.io/badge/JavaScript-172033?style=flat-square&logo=javascript&logoColor=5eead4)
+![TypeScript](https://img.shields.io/badge/TypeScript-172033?style=flat-square&logo=typescript&logoColor=5eead4)
+![PHP](https://img.shields.io/badge/PHP-172033?style=flat-square&logo=php&logoColor=5eead4)
+![C](https://img.shields.io/badge/C-172033?style=flat-square&logo=c&logoColor=5eead4)
+![C++](https://img.shields.io/badge/C%2B%2B-172033?style=flat-square&logo=cplusplus&logoColor=5eead4)
+![Java](https://img.shields.io/badge/Java-172033?style=flat-square&logo=openjdk&logoColor=5eead4)
+![Rust](https://img.shields.io/badge/Rust-172033?style=flat-square&logo=rust&logoColor=5eead4)
+![Bash](https://img.shields.io/badge/Bash-172033?style=flat-square&logo=gnubash&logoColor=5eead4)
 
-Maintenu par **Nyx (Samy Bensalem)**  
-Site : [bensalem.dev](https://bensalem.dev)  
-GitHub : [@Nyx-Off](https://github.com/Nyx-Off)  
-Licence : MIT · Contributions bienvenues
+### Web &amp; données
 
-───────────────────────────────────────────────
-> ./nyx --lang en
-───────────────────────────────────────────────
+![HTML5](https://img.shields.io/badge/HTML5-172033?style=flat-square&logo=html5&logoColor=a78bfa)
+![CSS](https://img.shields.io/badge/CSS-172033?style=flat-square&logo=css&logoColor=a78bfa)
+![Node.js](https://img.shields.io/badge/Node.js-172033?style=flat-square&logo=nodedotjs&logoColor=a78bfa)
+![Flask](https://img.shields.io/badge/Flask-172033?style=flat-square&logo=flask&logoColor=a78bfa)
+![FastAPI](https://img.shields.io/badge/FastAPI-172033?style=flat-square&logo=fastapi&logoColor=a78bfa)
+![SQL](https://img.shields.io/badge/SQL-172033?style=flat-square&logo=postgresql&logoColor=a78bfa)
+![MongoDB](https://img.shields.io/badge/MongoDB-172033?style=flat-square&logo=mongodb&logoColor=a78bfa)
 
-┌─────────────────────────────────────────────┐
-│  Samy Bensalem  —  Nyx                     │
-│  Cybersecurity • SysAdmin • Dev            │
-│  https://bensalem.dev                    │
-└─────────────────────────────────────────────┘
+### Systèmes, infrastructure &amp; DevOps
 
-> whoami  
-> samy.bensalem (aka Nyx)
+![Linux](https://img.shields.io/badge/Linux-172033?style=flat-square&logo=linux&logoColor=5eead4)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-172033?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-172033?style=flat-square&logo=docker&logoColor=5eead4)
+![Proxmox](https://img.shields.io/badge/Proxmox-172033?style=flat-square&logo=proxmox&logoColor=5eead4)
+![Nginx](https://img.shields.io/badge/Nginx-172033?style=flat-square&logo=nginx&logoColor=5eead4)
+![Git](https://img.shields.io/badge/Git-172033?style=flat-square&logo=git&logoColor=5eead4)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-172033?style=flat-square&logo=githubactions&logoColor=5eead4)
 
-> cat /about  
-Network administrator & cybersecurity specialist, passionate about code,  
-infrastructure, and digital security.  
-I build compact, useful, and well-documented tools —  
-often with a creative touch (UI, games, or fantasy universes).
+Active Directory / GPO · GLPI · Virtualisation · Sauvegardes · Monitoring · Administration réseau
 
-───────────────────────────────────────────────
-> systemctl status nyx
+### Cybersécurité
 
-🧠  Education: MSc in Cybersecurity — E3IN / ESIEE-IT  
-🏢  Work-study: Inovie / Biofutur — Security & Infrastructure  
-⚙️  Languages: Bash · Python · C · C++ · PHP · JS/TS · SQL  
-🖥️  Stack: Linux · Docker · AD/GPO · Nginx · FastAPI · GitHub Actions  
-📚  Focus: EBIOS RM · OpenSSL · PKI · Wireshark · Hardening  
+| Domaine | Compétences et outils |
+| :--- | :--- |
+| Sécurité des systèmes | Durcissement, gestion des accès, pare-feu, audit |
+| Défense &amp; analyse | Wireshark, honeypots, veille, analyse réseau |
+| Cryptographie | OpenSSL, PKI, chiffrement et protection des données |
+| Analyse des risques | EBIOS RM, évaluation des risques |
+| Sécurité offensive | Tests d'intrusion en environnement autorisé, OSINT |
 
-───────────────────────────────────────────────
-> ls ~/projects -l
+## `$ cat education.log`
 
-📁 honeypot-dashboard/  
- ↳ Flask + MongoDB honeypot metrics · Dockerized dashboard
+| Diplôme / formation | Établissement | Année |
+| :--- | :--- | :--- |
+| **Master 2 Cybersécurité – E3IN (Bac+5)** | ESIEE-IT | 2026 |
+| Bachelor informatique – Cybersécurité (Bac+3) | ESIEE-IT | 2024 |
+| BTS Systèmes Numériques – Informatique et Réseaux | ESIEE-IT | 2022 |
 
-📁 NyxLabs-QR-Suite/  
- ↳ Multi-language QR toolkit (CLI + Web UI)
+## `$ git log --career`
 
-📁 CyberNet-Portfolio/  
- ↳ Lightweight PHP/JS portfolio · GitHub auto-sync
+- **2022–2026 · Administrateur Réseaux &amp; Sécurité, BIOFUTUR** — parc informatique, solutions de cybersécurité, gestion des sauvegardes et GLPI.
+- **2020–2022 · Développeur web, BERIM puis BIOFUTUR** — conception, refonte, maintenance et sécurisation de sites web.
+- **Depuis 2026 · Fondateur &amp; développeur de Project NAT20.**
 
-📁 CryptoForge/  
- ↳ Educational file encryption/decryption tool
+## `$ ssh nyx --lang en`
 
-📁 CoinKeeperRPG/  
- ↳ Mini-RPG experiment mixing finance & gamified progress
+<details>
+<summary><strong>English introduction</strong></summary>
 
-───────────────────────────────────────────────
-> cat /skills
+I am Samy Bensalem, also known as Nyx, a cybersecurity graduate from ESIEE-IT with a Master's degree (Bac+5) and a Bachelor's-level qualification in computer science.
 
-Infrastructure & Security  
-    → Linux · Docker · AD · Monitoring · Firewall · Hardening  
-Development  
-    → Bash · Python · C/C++ · PHP · JavaScript / TypeScript  
-Web & UI  
-    → HTML · CSS · Vanilla JS · minimal frameworks  
-Methodologies  
-    → EBIOS RM · PKI · Cryptography · Light Pentesting  
-Languages  
-    → 🇬🇧 English (B1/B2) · 🇪🇸 Spanish (A2/B1)
+My work combines network and systems administration, cybersecurity, software development and self-hosted infrastructure. I enjoy building reliable applications, automating recurring tasks, and exploring how technology can improve creative projects.
 
-───────────────────────────────────────────────
-> history | grep "career"
+I am also the founder and developer of **[Project NAT20](https://project-nat20.com/)**, a virtual tabletop platform for tabletop role-playing games.
 
-2022-2025 : Network & Security Admin @ BIOFUTUR / INOVIE  
- – IT management, monitoring, GPO, GLPI, backups  
- – Deployment of cybersecurity and hardening solutions
+</details>
 
-2020-2022 : Freelance Web Developer  
- – Website redesigns, client modules, security optimization
+---
 
-🎓 Cybersecurity academic path  
- – BTS SIO → Bachelor → MSc E3IN / ESIEE-IT
+<div align="center">
 
-───────────────────────────────────────────────
-> curl https://bensalem.dev --head
+**Build with purpose. Secure by design.**
 
-HTTP/1.1 200 OK  
-Server: nginx  
-Description: Centralized portfolio, CV, projects & contact  
-Contact: samy.bensalem@etik.com · samy@bensalem.dev  
+[![Portfolio](https://img.shields.io/badge/Portfolio-bensalem.dev-172033?style=for-the-badge&logo=firefoxbrowser&logoColor=5eead4)](https://bensalem.dev/)
+[![Contact](https://img.shields.io/badge/Contact-Email-172033?style=for-the-badge&logo=maildotru&logoColor=a78bfa)](mailto:samy@bensalem.dev)
 
-───────────────────────────────────────────────
-> echo "Philosophy"
-
-- Keep it **simple** and **readable**.  
-- Focus on **stability and clarity**.  
-- Share and document every project.  
-- Mix **tech** with **creative design** — that’s the fun part.
-
-───────────────────────────────────────────────
-> ./nyx --credits
-
-Maintained by **Nyx (Samy Bensalem)**  
-Website: [bensalem.dev](https://bensalem.dev)  
-GitHub: [@Nyx-Off](https://github.com/Nyx-Off)  
-License: MIT · Contributions welcome
-
-───────────────────────────────────────────────
-> exit 0
-```
+</div>
